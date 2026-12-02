@@ -1,0 +1,11 @@
+{
+  "id": "47841557",
+  "company": "KORUR S.R.L.",
+  "status": "activ",
+  "location": [
+    "Sâncraiu de Mureș"
+  ],
+  "website": [],
+  "career": [],
+  "scraperFile": "https://github.com/peviitor-scrapers/korur-srl-python-scraper/actions/workflows/job-seeker-ro-spider.yml"
+}
